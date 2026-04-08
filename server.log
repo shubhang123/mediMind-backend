@@ -1,0 +1,19 @@
+INFO:     Started server process [46585]
+INFO:     Waiting for application startup.
+/Users/shubhangchakrawarty/Projects/medbot/venv/lib/python3.11/site-packages/spacy/util.py:910: UserWarning: [W095] Model 'en_core_sci_md' (0.5.0) was trained with spaCy v3.2.3 and may not be 100% compatible with the current version (3.7.5). If you see errors or degraded performance, download a newer compatible model or retrain your custom model with the current spaCy version. For more details and available updates, run: python -m spacy validate
+  warnings.warn(warn_msg)
+INFO:     Application startup complete.
+ERROR:    [Errno 48] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+Initializing MedicalGraphRAG system...
+Loading medical embedding model...
+Using device: MPS (Metal Performance Shaders)
+Loading medical NLP model: en_core_sci_md ...
+Loaded FAISS index with 301163 vectors
+Loaded knowledge graph with 679277 nodes
+Loaded metadata for 0 documents
+Loading medical ontology: umls (placeholder)
+Loading medical ontology: snomed_ct (placeholder)
+Shutting down — saving data...
+Data saved to medical_rag_storage

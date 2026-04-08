@@ -1,0 +1,3 @@
+"""
+MedBot API sub-package.
+"""
